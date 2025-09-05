@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleaning Service</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   
+  <nav>
+    <div class="logo">
+      <img src="images/logo.png" alt="Blueshine Logo">
+      <span>Blueshine</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About us</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="project.html">Project</a>
+    </div>
+
+    <div class="search-container">
+      <input type="text" placeholder="Search Here...">
+      <i class="fas fa-search"></i>
+    </div>
+
+    <div class="user-circle" id="userToggle">
+      <i class="fa-solid fa-circle-user"></i>
+      <span class="signin-text" id="signinText">SIGNIN</span>
+    </div>
+  </nav>
+
+  <!-- Modal -->
+  <div class="signin-modal" id="signinModal">
+    <div class="signin-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h2>SIGNIN</h2>
+     <form action="home.html" method="get">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email ID" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">SUBMIT NOW</button>
+      </form>
+    </div>
+  </div>
+
+ 
+  <section class="hero">
+    <img src="images/contacthero.jpg" alt="Cleaning Team">
+  </section>
+
+
+  <section class="contact-section">
+  <h2>Contact Details</h2>
+  <div class="contact-container">
+    <!-- Location -->
+    <div class="contact-card">
+      <i class="fa-solid fa-location-dot"></i>
+      <h3>Location</h3>
+      <p>78 Beechwood Ave.<br>Sarasota, FL 34231</p>
+    </div>
+
+    <!-- Email -->
+    <div class="contact-card">
+      <i class="fa-solid fa-envelope"></i>
+      <h3>E-mail</h3>
+      <p>example@gmail.com<br>debra.holt@example.com</p>
+    </div>
+
+    <!-- Phone -->
+    <div class="contact-card">
+      <i class="fa-solid fa-phone"></i>
+      <h3>Contact</h3>
+      <p>019457896332<br>016457896333</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="contact-wrapper">
+    <div class="contact-box">
+      <div class="contact-head">
+        <h2>Have a Doubt ? We’ve Got the Solution—Contact Us Now!</h2>
+        <h3>Write Us</h3>
+        <p>We are always happy to be of service to you. Be sure to listen to the <br> prompt to help direct you to the right person.</p>
+      </div>
+
+      <div class="contact-body">
+        <!-- Form -->
+       <form class="contact-form-box" action="home.html">
+  <label for="fullname">Full Name</label>
+  <input type="text" id="fullname" placeholder="">
+
+  <label for="useremail">Email</label>
+  <input type="email" id="useremail" placeholder="">
+
+  <label for="userphone">Phone Number</label>
+  <input type="tel" id="userphone" placeholder="">
+
+  <label for="usermessage">Your Message</label>
+  <textarea id="usermessage" placeholder=""></textarea>
+
+  <button type="submit">SEND NOW</button>
+</form>
+
+        <!-- Images -->
+        <div class="contact-pics">
+          <img src="images/con1.png"  alt="Phone 1">
+          <img src="images/con2.png" alt="Phone 2">
+          <img src="images/con3.png" alt="Phone 3">
+          <img src="images/con4.png" alt="Phone 4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+   <footer class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Blueshine Logo">
+      <div>
+        <h2>Blueshine</h2>
+        <p>2025 Blueshine Limited</p>
+      </div>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="footer-links">
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li>About us</li>
+          <li>Blueshine corporate</li>
+          <li>Careers</li>
+          <li>Team</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact us</h3>
+        <ul>
+          <li>Help & Support</li>
+          <li>Partner with us</li>
+          <li>Ride with us</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Available in</h3>
+        <ul>
+          <li>Coimbatore</li>
+          <li>Bengaluru</li>
+          <li>Chennai</li>
+          <li>Kolkata</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li>Terms & Conditions</li>
+          <li>Cookie policy</li>
+          <li>Privacy Policy</li>
+        </ul>
+      </div>
+      <div class="info-with-social">
+        <div>
+          <h3>Information</h3>
+          <ul>
+            <li>Location</li>
+            <li>Email</li>
+            <li>Social Media</li>
+          </ul>
+        </div>
+        <div class="social-icons">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+        </div>
+      </div>
+    </div>
+
+    <!-- App Section -->
+    <div class="app-section">
+      <p>For better experience, download the app now</p>
+      <div class="app-buttons">
+      <img src="images/google.png" alt="Google Play" class="google-badge">
+        <img src="images/apple.png" alt="App Store" class="apple-badge">
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
